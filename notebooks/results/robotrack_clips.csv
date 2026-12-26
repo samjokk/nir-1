@@ -1,0 +1,16 @@
+clip,robot,offset,queries,robot_queries,frames_with_mask,frames_with_parts,matched_edges,part_edges
+Sun_May_28_17_45_50_2023_recordings_MP4_ego,Franka,0,1,0,31,0,72,0
+303f470e03136909_28834630_seg0052,Franka,0,8,6,31,0,72,0
+Mon_May_8_16_07_35_2023_recordings_MP4_exo,Franka,0,2,0,31,0,72,0
+2c7cb6013732fbcb_23804457_seg0040,Franka,0,11,10,31,0,72,0
+Wed_Aug_9_15_31_30_2023_recordings_MP4_exo,Franka,87,1,0,31,0,72,0
+so100_taxitain_so100_obj_to_bin_v2,SO-100,0,9,4,31,15,72,24
+so100_Hennadiy_so100_50,SO-100,0,5,4,31,0,72,0
+so100_jsyoon80_act_so100_test1,SO-100,0,16,16,31,10,72,14
+so100_samanthalhy_so100_herding_1,SO-100,0,12,4,31,0,72,0
+so100_pranavsaroha_so100_medicine_0605_test,SO-100,0,7,1,15,0,24,0
+bimanual_yam_allenai_13122025-cut-02,YAM,0,13,11,31,0,72,0
+bimanual_yam_allenai_17012026-scan-08,YAM,0,9,5,31,0,72,0
+bimanual_yam_allenai_12012026-block3-3,YAM,0,14,9,31,0,72,0
+bimanual_yam_allenai_12012026-block3-1,YAM,0,8,2,0,0,0,0
+bimanual_yam_allenai_12012026-block1-2,YAM,0,9,8,31,0,72,0

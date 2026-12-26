@@ -1,0 +1,154 @@
+{
+  "Sun_May_28_17_45_50_2023_recordings_MP4_ego": {
+    "robot": "Franka",
+    "technical": []
+  },
+  "303f470e03136909_28834630_seg0052": {
+    "robot": "Franka",
+    "technical": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      7
+    ]
+  },
+  "Mon_May_8_16_07_35_2023_recordings_MP4_exo": {
+    "robot": "Franka",
+    "technical": []
+  },
+  "2c7cb6013732fbcb_23804457_seg0040": {
+    "robot": "Franka",
+    "technical": [
+      0,
+      1,
+      2,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ]
+  },
+  "Wed_Aug_9_15_31_30_2023_recordings_MP4_exo": {
+    "robot": "Franka",
+    "technical": []
+  },
+  "so100_taxitain_so100_obj_to_bin_v2": {
+    "robot": "SO-100",
+    "technical": [
+      0,
+      5,
+      7,
+      9
+    ]
+  },
+  "so100_Hennadiy_so100_50": {
+    "robot": "SO-100",
+    "technical": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "so100_jsyoon80_act_so100_test1": {
+    "robot": "SO-100",
+    "technical": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14,
+      15,
+      16
+    ]
+  },
+  "so100_samanthalhy_so100_herding_1": {
+    "robot": "SO-100",
+    "technical": [
+      2,
+      9,
+      10,
+      12
+    ]
+  },
+  "so100_pranavsaroha_so100_medicine_0605_test": {
+    "robot": "SO-100",
+    "technical": [
+      2
+    ]
+  },
+  "bimanual_yam_allenai_13122025-cut-02": {
+    "robot": "YAM",
+    "technical": [
+      0,
+      1,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  "bimanual_yam_allenai_17012026-scan-08": {
+    "robot": "YAM",
+    "technical": [
+      0,
+      1,
+      5,
+      6,
+      7
+    ]
+  },
+  "bimanual_yam_allenai_12012026-block3-3": {
+    "robot": "YAM",
+    "technical": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      13
+    ]
+  },
+  "bimanual_yam_allenai_12012026-block3-1": {
+    "robot": "YAM",
+    "technical": [
+      0,
+      4
+    ]
+  },
+  "bimanual_yam_allenai_12012026-block1-2": {
+    "robot": "YAM",
+    "technical": [
+      0,
+      1,
+      2,
+      4,
+      6,
+      7,
+      8,
+      9
+    ]
+  }
+}
